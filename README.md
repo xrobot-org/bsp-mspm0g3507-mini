@@ -94,7 +94,7 @@ git clone --recursive https://github.com/xrobot-org/bsp-mspm0g3507-mini.git
 cd bsp-mspm0g3507-mini
 export MSPM0_SDK_INSTALL_DIR="<SDK 目录>"
 export SYSCONFIG_TOOL="<SysConfig 目录>/sysconfig_cli.sh"
-pip install xrobot==1.0.1
+pip install git+https://github.com/xrobot-org/XRobot.git@613211fcdf836734859b72ff4f61a81f1ac624e0
 xrobot setup
 cmake --preset debug
 cmake --build --preset debug
@@ -107,7 +107,7 @@ git clone --recursive https://github.com/xrobot-org/bsp-mspm0g3507-mini.git
 cd bsp-mspm0g3507-mini
 $env:MSPM0_SDK_INSTALL_DIR = "<SDK 目录>"
 $env:SYSCONFIG_TOOL = "<SysConfig 目录>\sysconfig_cli.bat"
-pip install xrobot==1.0.1
+pip install git+https://github.com/xrobot-org/XRobot.git@613211fcdf836734859b72ff4f61a81f1ac624e0
 xrobot setup
 cmake --preset debug
 cmake --build --preset debug
