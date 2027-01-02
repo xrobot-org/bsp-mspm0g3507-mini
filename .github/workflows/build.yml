@@ -16,6 +16,6 @@ jobs:
   build:
     permissions:
       contents: write
-    uses: xrobot-org/XRobot/.github/workflows/bsp-mspm0-ci.yml@613211fcdf836734859b72ff4f61a81f1ac624e0
+    uses: xrobot-org/XRobot/.github/workflows/bsp-mspm0-ci.yml@v1
     with:
       project: mspm0_minidb48
